@@ -51,8 +51,8 @@
             "checksum": "b6827b1a01f4ae8e6c849900d84da7e7269830d4e5902eb43b10bd8c65c5e531"
         },
         {
-            "url": "https://github.com/jasp-stats-modules/jaspTTests/releases/download/0.96.5-beta.519_R-4-5-2_Beta/jaspTTests_0.96.5-beta.519_MacOS_arm64_R-4-5-2.JASPModule",
-            "checksum": "37b95af00ef0097aec2decf98c06008e0ed075e3030ef5dce344eb20662b037f"
+            "url": "https://github.com/jasp-stats-modules/jaspTTests/releases/download/0.96.5-beta.520_R-4-5-2_Beta/jaspTTests_0.96.5-beta.520_MacOS_arm64_R-4-5-2.JASPModule",
+            "checksum": "de3d71b9d3525c0018b66762b15defa679cd158954a2ca291de541c3f995dd35"
         }
     ],
     "MacOS-x86_64": [
