@@ -2,91 +2,91 @@
     "Windows-x86_64": [
         {
             "url": "https://github.com/jasp-stats-modules/jaspAnova/releases/download/0.96.9-beta.1_R-4-6-2_Beta/jaspAnova_0.96.9-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "d0b2095677496197be4b859c869b08ed0e1ab433a5f0ee387d972cc33c3dc6a6"
+            "checksum": "b8529efaafdeda7e4a81eb536d5785bcaad54f2aa41ddd0f4ca36885229b2d4f"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspDescriptives/releases/download/0.98.1-beta.1_R-4-6-2_Beta/jaspDescriptives_0.98.1-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "482c0f6c074d75940f6dab22f77b0e462ca89a37c5741619e22262281922ec9f"
+            "checksum": "f2877397fcc4c3d6cf7ad23688d14d8aac5592f9158b1fda7adbd67e888cf2d8"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspFactor/releases/download/0.98.1-beta.1_R-4-6-2_Beta/jaspFactor_0.98.1-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "f02376130199ab04231f19a9ffbad5a9d59a2ffb13fbd91f6815e08d18ca6ad5"
+            "checksum": "805673f5ccfbdb1a3dbdca9ad4fc7415e15e8352463e45fe87670f23d32176dc"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspFrequencies/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspFrequencies_0.96.5-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "de390b5d09641f597d378a5231470668f6a416365ecd52701bc8771dfa82b88c"
+            "checksum": "457fe561fd1e9b66674ab8ce832e201db04e8d698fdec4fba2bb7cfe591fcb90"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspMixedModels/releases/download/0.96.4-beta.1_R-4-6-2_Beta/jaspMixedModels_0.96.4-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "194a038cdd72a9c80c21a97c7882e2cb46d6b35e59ae2c48df0675e509d51e39"
+            "checksum": "2f5aee79bf1a409283e04730ed90cd88dbbb96e0100c3227a073442c81195109"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspRegression/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspRegression_0.96.5-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "35d6d925a06a31a04568129fa59a6659e8e62ec5a25deddc221a847ba0ee0d18"
+            "checksum": "98fb6cff409c48da6d60f031d2f8c35344e6211a13503097cbb05db3ed5606ef"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspTTests/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspTTests_0.96.5-beta.1_Windows_x86-64_R-4-6-2.JASPModule",
-            "checksum": "7479dfa21cc4f87b8143029676914694b51591c8823e6f3b0bd72996c445d14a"
+            "checksum": "1c9fe0fd254234c20b7bd5d39606309428a332844dbc7498ac3cfcc6c4a4d11f"
         }
     ],
     "MacOS-arm64": [
         {
             "url": "https://github.com/jasp-stats-modules/jaspAnova/releases/download/0.96.9-beta.1_R-4-6-2_Beta/jaspAnova_0.96.9-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "35da96e20cf9c265a4a0d3ec9e630dd9150b4c0dbe36eec4513d4ab6780ee441"
+            "checksum": "fe860f927a772103c4a16f4482f15d45c61a4064c3d237dbd147c78ed19d68f1"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspDescriptives/releases/download/0.98.1-beta.1_R-4-6-2_Beta/jaspDescriptives_0.98.1-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "b9012a536031f864f01b68d518228a5e80a99020ea119b4d61f9addf94de6ced"
+            "checksum": "873a7eae24e213165ce7790f25a16d29203c94b8dd34ffe87da210c41801314a"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspFactor/releases/download/0.98.1-beta.1_R-4-6-2_Beta/jaspFactor_0.98.1-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "a0cc0fec9debfa6a3f7839f0fec24f1ef9d695ae2059ff3afcfd1f7290bcc980"
+            "checksum": "049828a291b78c61d73defdbb917fd51619d0ba4c6ffc939dd41fa5ab1a08860"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspFrequencies/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspFrequencies_0.96.5-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "a2b6a9b85d0c5350e48689e6dafd47ab8d41677856e21bc182d919c53d9806fd"
+            "checksum": "ccf5bb0e5747c4e971b566b7cdf39a4f7c57d7b8038b7f3f07396ccc80e948af"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspMixedModels/releases/download/0.96.4-beta.1_R-4-6-2_Beta/jaspMixedModels_0.96.4-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "2678bf4f9422e6dd25d906ef102d079150624afe98401bf118e12b9ae49369cd"
+            "checksum": "d1bbbdd8b694b8d08b3a9d8513f89cda3f14af8f5c02ab8827bfe8be5d7ffeaa"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspRegression/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspRegression_0.96.5-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "5c2108059d32ddeacb1b4afadc3c6fc58a0de9a1bbdc1529eb8c8c6d8cd86e6e"
+            "checksum": "6cba24ac426f6e0a1b6758013b8e422b85616d5f894749199bfbf47b1ab34993"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspTTests/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspTTests_0.96.5-beta.1_MacOS_arm64_R-4-6-2.JASPModule",
-            "checksum": "ccd6ff8cb0702d3e99d03c6b8bdf82ff5d5b1d26a9b87bf0642b8000868650f7"
+            "checksum": "e0d0cf59c70ceddac4e920a10b1347d5f55630295f58022bb1dd5c66c653e327"
         }
     ],
     "MacOS-x86_64": [
         {
             "url": "https://github.com/jasp-stats-modules/jaspAnova/releases/download/0.96.9-beta.1_R-4-6-2_Beta/jaspAnova_0.96.9-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "eaff191e251907dfc92bfd10faa4ce63d8a9f76243f3562f5779b36342e5fe4c"
+            "checksum": "7495308833514b2e2111c271cb9b77a2d3744c3140618cabc6d2b43ee56e6bab"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspDescriptives/releases/download/0.98.1-beta.1_R-4-6-2_Beta/jaspDescriptives_0.98.1-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "cb13ac1ee703220a01a056232cda4b5729d0f0984d7a744c605327a3be226230"
+            "checksum": "b92389fe743cd2c28e41db3450002545235279823ee8920d69604e09750f2b3a"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspFactor/releases/download/0.98.1-beta.1_R-4-6-2_Beta/jaspFactor_0.98.1-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "f4a1f684012e2b0e5483f084a87fd40eab27528af787d740354f1b64fdc817e4"
+            "checksum": "e2b8254d2a1b6aa719acfada82f38727e596b7eb7f758e5f7d03dc55ee67fe31"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspFrequencies/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspFrequencies_0.96.5-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "b7ec60ee18bdd840b47c2fa97d78f2c0cdb027a16f4d86a4bde1cca251334eea"
+            "checksum": "53eb3c60322a3a09dc93957c6617fb9b000bb151b60e9fe65f4a6f07e84f3b9f"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspMixedModels/releases/download/0.96.4-beta.1_R-4-6-2_Beta/jaspMixedModels_0.96.4-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "76189caa0993d7ded6ccbfa8f07a861771ad7aec8afbf8511427b9b62c8190e5"
+            "checksum": "8930db954011584209890a3e7921658059ea78b9c1c9734abe2be16bf070509a"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspRegression/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspRegression_0.96.5-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "50d68de10e2d8e966d264f31193edfd1ef4def08593cd515800c951676a768a0"
+            "checksum": "ab1a3f0566702945c335fa6b5fec3a9b0b74ca49e6a623714cae46c1e5140a29"
         },
         {
             "url": "https://github.com/jasp-stats-modules/jaspTTests/releases/download/0.96.5-beta.1_R-4-6-2_Beta/jaspTTests_0.96.5-beta.1_MacOS_x86_64_R-4-6-2.JASPModule",
-            "checksum": "4ad31e8fa87f9752c426f96cc419bb91a55d17fec408e20229be500acb2d05f8"
+            "checksum": "0b9ee337014a1e87b6944a05ca609c3c5ae8da70700b687d96ce295e4a590e18"
         }
     ]
 }
